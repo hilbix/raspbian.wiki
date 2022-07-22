@@ -4,8 +4,8 @@ Hence I need to redo it step by step.
 
 # License notes
 
-**Important!** I hereby clearly state, that this is an inofficial redistriubution of code found elsewhere.
-I do not claim anything like a Copyright or other rights on the code.
+> **Important! I hereby clearly state, that this is an inofficial redistriubution of code found elsewhere.
+> I do not claim anything like a Copyright or other rights to me on the code or similar.**
 
 This here is just a note to make clear, that I am perfectly allowed to publish the code you find here and any takedown notice would be unlawful:
 
