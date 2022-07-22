@@ -21,7 +21,7 @@ With on exception: The copied code must be lawfully disclosed by the owner, as u
 
 But publishing the patches on <https://community.infineon.com/t5/Wi-Fi-Bluetooth-for-Linux/Cypress-Linux-WiFi-Driver-Release-FMAC-2022-05-11/td-p/353009> apparently happend in the intended and lawful way:
 
-ere is the resasoning why:
+Here is the resasoning why:
 
 - The code was published more than 2 months ago
 - It is very well known download source
